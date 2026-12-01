@@ -9,6 +9,6 @@ export function Ingredient({ pc, grilled = false, className = '' }: { pc: number
     {grilled && <path d={art.grillMarks} fill="none" stroke="#3A2019" strokeWidth="2.3" opacity=".55" strokeLinecap="round" />}
   </svg>;
 }
-export function Chef({ mood = 'normal', className = '' }: { mood?: 'normal' | 'happy' | 'wonder'; className?: string }) {
-  return <Image className={`ss-chef ${className}`} src={art.chef[mood]} width={400} height={500} style={{ objectFit: 'contain' }} alt="" aria-hidden="true" />;
+export function Chef({ mood = 'normal', className = '', portrait = false }: { mood?: 'normal' | 'happy' | 'wonder'; className?: string; portrait?: boolean }) {
+  return <Image className={`ss-chef ${className}`} src={(portrait ? art.chefPortrait : art.chef)[mood]} width={400} height={500} style={{ objectFit: 'contain' }} alt="" aria-hidden="true" />;
 }

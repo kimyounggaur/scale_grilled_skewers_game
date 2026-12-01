@@ -78,3 +78,15 @@ export function formatMessage(id: string, values: MessageValues = {}, notation: 
   if (typeof values.twin === 'string' && id !== 'T-61') result += ' ' + formatMessage('T-61', values, notation, actualId);
   return result;
 }
+
+export const SHOP_MODEL = {
+  activate: '가게를 3D로 둘러보기',
+  label: '입체 꼬치 가게',
+  instructions: '드래그하거나 방향키로 가게를 돌려 보세요.',
+  loading: '입체 가게를 준비하고 있어요…',
+  unavailable: '입체 보기를 열 수 없어 가게 그림을 보여 드려요.',
+  reset: '처음 각도로',
+  left: '가게 왼쪽으로 돌리기',
+  right: '가게 오른쪽으로 돌리기',
+  close: '그림으로 보기',
+} as const;
